@@ -1,0 +1,50 @@
+{
+    "Wheat": {
+        "best_sowing_time": "November to December",
+        "fertilizer_schedule": "Basal: NP 12:32:16, Top Dressing: Urea at 21 and 45 days after sowing.",
+        "common_pests": [
+            "Aphids",
+            "Armyworm",
+            "Brown Rust"
+        ],
+        "harvesting_time": "March to April",
+        "irrigation_tips": "Critical stages: CRI (21 days), Tillering, Flowering, and Grain Filling.",
+        "market_advice": "Check prices in local mandis before selling; storage can help if prices are low."
+    },
+    "Rice": {
+        "best_sowing_time": "June to July (Kharif)",
+        "fertilizer_schedule": "NPK 100:50:50. Apply Zinc Sulphate for better yield.",
+        "common_pests": [
+            "Stem Borer",
+            "Leaf Folder",
+            "Blast"
+        ],
+        "harvesting_time": "October to November",
+        "irrigation_tips": "Maintain standing water (5cm) during vegetative and flowering stages.",
+        "market_advice": "Ensure moisture content is below 14% before selling to get better rates."
+    },
+    "Cotton": {
+        "best_sowing_time": "May to June",
+        "fertilizer_schedule": "NPK 120:60:60. Use multiple splits for Nitrogen.",
+        "common_pests": [
+            "Pink Bollworm",
+            "Whitefly",
+            "Thrips"
+        ],
+        "harvesting_time": "October to February (Multiple pickings)",
+        "irrigation_tips": "Avoid water stress during square formation and flowering.",
+        "market_advice": "Grade the cotton by quality to receive a premium price."
+    },
+    "Sugarcane": {
+        "best_sowing_time": "January to March (Suru), July to August (Adsali)",
+        "fertilizer_schedule": "Basal: 250:115:115 NPK. Add Sulphur for sugar content.",
+        "common_pests": [
+            "Root Borer",
+            "Early Shoot Borer",
+            "Pyrilla"
+        ],
+        "harvesting_time": "10-14 months after planting",
+        "irrigation_tips": "Needs regular irrigation every 7-10 days. Use drip for 30-40% water saving.",
+        "market_advice": "Coordinate with sugar factories for timely cutting orders."
+    }
+}

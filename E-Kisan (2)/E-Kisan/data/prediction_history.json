@@ -1,0 +1,40 @@
+[
+    {
+        "id": "1",
+        "timestamp": "2026-02-09T15:00:21.885539",
+        "Crop": "Arhar",
+        "Season": "Autumn",
+        "State": "Andhra Pradesh",
+        "Area": 10.0,
+        "Production": 0.0,
+        "Temperature": "Moderate",
+        "Annual_Rainfall": "Medium Rain",
+        "Fertilizer": 150.0,
+        "Pesticide": 5.0,
+        "Crop_Year": 2024,
+        "Soil_Type": "Clay",
+        "Humidity": "Normal",
+        "Soil_pH": 6.5,
+        "predicted_yield": 2.3377142780790177,
+        "total_production": 23.377142780790177
+    },
+    {
+        "id": "2",
+        "timestamp": "2026-02-09T15:00:38.984858",
+        "Crop": "Jowar",
+        "Season": "Rabi",
+        "State": "Andhra Pradesh",
+        "Area": 99.8,
+        "Production": 0.0,
+        "Temperature": "Moderate",
+        "Annual_Rainfall": "Medium Rain",
+        "Fertilizer": 152.0,
+        "Pesticide": 5.0,
+        "Crop_Year": 2025,
+        "Soil_Type": "Clay",
+        "Humidity": "Normal",
+        "Soil_pH": 6.5,
+        "predicted_yield": 4.929135344036202,
+        "total_production": 491.9277073348129
+    }
+]

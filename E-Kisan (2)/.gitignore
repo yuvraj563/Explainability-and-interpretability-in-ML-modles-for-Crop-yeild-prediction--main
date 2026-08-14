@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+build/
+dist/
+
+# ML Models
+*.pkl
+*.joblib
+*.h5
+
+# Data
+*.csv
+*.xlsx
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db

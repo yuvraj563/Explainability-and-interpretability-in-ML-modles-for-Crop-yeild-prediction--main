@@ -1,0 +1,67 @@
+{
+    "Maharashtra": {
+        "Pune": {
+            "soil_type": "Black Soil",
+            "climate": "Tropical Wet and Dry",
+            "avg_rainfall": 722,
+            "major_crops": [
+                "Sugarcane",
+                "Wheat",
+                "Bajra"
+            ]
+        },
+        "Nagpur": {
+            "soil_type": "Deep Black Soil",
+            "climate": "Tropical Savanna",
+            "avg_rainfall": 1162,
+            "major_crops": [
+                "Orange",
+                "Cotton",
+                "Soyabean"
+            ]
+        },
+        "Nashik": {
+            "soil_type": "Red Soil",
+            "climate": "Semi-arid",
+            "avg_rainfall": 812,
+            "major_crops": [
+                "Grapes",
+                "Onion",
+                "Vegetables"
+            ]
+        }
+    },
+    "Punjab": {
+        "Ludhiana": {
+            "soil_type": "Alluvial Soil",
+            "climate": "Subtropical Semi-arid",
+            "avg_rainfall": 730,
+            "major_crops": [
+                "Wheat",
+                "Rice",
+                "Maize"
+            ]
+        },
+        "Amritsar": {
+            "soil_type": "Loamy Soil",
+            "climate": "Semi-arid",
+            "avg_rainfall": 700,
+            "major_crops": [
+                "Wheat",
+                "Basmati Rice"
+            ]
+        }
+    },
+    "Karnataka": {
+        "Mandya": {
+            "soil_type": "Red Sandy Loam",
+            "climate": "Tropical Savanna",
+            "avg_rainfall": 800,
+            "major_crops": [
+                "Sugarcane",
+                "Rice",
+                "Ragi"
+            ]
+        }
+    }
+}
