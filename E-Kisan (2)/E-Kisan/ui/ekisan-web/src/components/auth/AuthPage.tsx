@@ -76,7 +76,7 @@ export const AuthPage = () => {
                         {isAdmin ? <ShieldCheck className="w-8 h-8" /> : <Leaf className="w-8 h-8" />}
                     </div>
                     <h1 className="text-2xl font-black text-gray-800 tracking-tight">
-                        {isAdmin ? 'Admin Portal' : 'E-Kisan'}
+                        {isAdmin ? 'Admin Portal' : 'Krishi Sahayak'}
                     </h1>
                     <p className="text-gray-500 text-sm font-medium mt-1">
                         {activeTab === 'login' ? 'Login to continue' : 'Create your account'}

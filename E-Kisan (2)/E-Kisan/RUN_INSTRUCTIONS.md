@@ -13,7 +13,7 @@ python -m uvicorn src.ekisan.api:app --host 0.0.0.0 --port 8001
 
 ### Terminal 2 (Frontend)
 ```powershell
-cd ui/ekisan-web
+cd E-Kisan\ui\ekisan-web
 npm run dev
 ```
 

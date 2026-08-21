@@ -209,7 +209,7 @@ function Dashboard() {
           <div className="p-2 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-xl shadow-lg shadow-emerald-500/20 text-white">
             <Leaf className="w-6 h-6" />
           </div>
-          <h1 className="text-xl font-extrabold text-gray-800 tracking-tight">E-Kisan AI</h1>
+          <h1 className="text-xl font-extrabold text-gray-800 tracking-tight">Krishi Sahayak</h1>
         </div>
 
         <nav className="flex-1 p-4 space-y-2 overflow-y-auto">
@@ -244,7 +244,7 @@ function Dashboard() {
       <div className="lg:hidden fixed top-0 w-full bg-white border-b border-gray-200 z-50 px-4 py-3 flex justify-between items-center shadow-sm">
         <div className="flex items-center space-x-2">
           <Leaf className="w-6 h-6 text-emerald-600" />
-          <span className="font-bold text-gray-800 text-lg">E-Kisan</span>
+          <span className="font-bold text-gray-800 text-lg">Krishi Sahayak</span>
         </div>
         <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="p-2 text-gray-600">
           {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
